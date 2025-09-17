@@ -160,3 +160,51 @@ ul {
 .button-draw:hover {
     background-color: var(--color-button-hover);
 }
+
+/* Sección de consulta con estilo diferente */
+.consulta-section {
+    background-color: var(--color-white); /* fondo diferente */
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 20px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Ajustes al título de consulta */
+.consulta-section .section-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: var(--color-text);
+}
+
+/* Resultados más destacados */
+.result-list {
+    margin-top: 15px;
+    color: var(--color-primary);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    background: var(--color-secondary);
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Contenedor de ambas secciones */
+.secciones-container {
+    display: flex;
+    gap: 20px; /* espacio entre secciones */
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Ajuste de cada sección */
+.secciones-container .input-section {
+    flex: 1; /* que ambas crezcan igual */
+    max-width: 500px;
+    border-radius: 20px; /* menos redondeado para estilo de tarjeta */
+}
